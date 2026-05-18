@@ -27,7 +27,7 @@ module top(
     wire y;
     wire [1:0] state;
 
-    fsm_mealy_parking fsm (
+    fsm_moore_parking fsm (
         .clk(slow_clk),
         .rst(BTNC),
         .w(SW[0]),
